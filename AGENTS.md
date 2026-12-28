@@ -28,7 +28,7 @@ Gmail and mbox archive on Cloudflare Workers. Bun monorepo. MIT.
 - No unit tests; e2e only when needed (Bikram, 2026-10-24).
 - DO schema changes are a new entry in `MIGRATIONS` (`apps/worker/src/mailbox.ts`); never edit a shipped one.
 - Refresh tokens stay in the Durable Object; no API response includes them.
-- What's new (status bar) shows the SemVer version and deployed commit, and lists each release's Key takeaways and merged PRs, built by `scripts/changelog.mjs` from git history and `apps/web/changelog.json` (written only by `scripts/release.sh`). Keep it; never hand-write entries.
+- What's new (status bar) shows the SemVer version and deployed commit, and lists each release's Key takeaways and merged PRs, built by `scripts/changelog.mjs` from git history and `apps/web/changelog.json` (written only by `lumen-ship release`). Keep it; never hand-write entries.
 - Deploys: Cloudflare Workers Builds deploys every push to `main` through `scripts/deploy.sh`, which checks the live app (`scripts/smoke.mjs`) and rolls back to the version before if the check fails. CI and releases: `.github/workflows/`, [docs/releases.md](docs/releases.md).
 
 ## Production never stalls (Bikram, 2026-10-27)
