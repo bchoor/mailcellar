@@ -16,6 +16,7 @@
     "deploy": "bun run build && wrangler deploy"
   },
   "devDependencies": {
+    "@columenlabs/lumen-ship": "0.1.351",
     "playwright": "1.63.0",
     "wrangler": "4.152.0"
   }

@@ -1,0 +1,14 @@
+{
+  "repo": "bchoor/mailcellar",
+  "notes": {
+    "prompt": ".github/release-prompt.md"
+  },
+  "changelog": {
+    "path": "apps/web/changelog.json"
+  },
+  "cadence": {
+    "every": 10,
+    "days": 7
+  },
+  "tags": "v0.*"
+}
